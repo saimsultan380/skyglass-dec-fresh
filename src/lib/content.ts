@@ -83,7 +83,7 @@ export const PRICING_CONTENT = {
     standard: {
       name: "Standard",
       heading: "Standard plans",
-      note: "Full amount payable for the selected term.",
+      note: "Full amount payable for the selected terms.",
     },
     premium: {
       name: "Premium",
