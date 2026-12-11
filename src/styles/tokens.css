@@ -1,0 +1,113 @@
+/* ==========================================================================
+   SKYGLASS IPTV — DESIGN TOKENS (LIGHT THEME ONLY)
+   Pure white (#FFFFFF) base, deep navy ink (#14163D), -50 soft spectrum
+   fields, and layered neutral navy-tinted depth.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Logo Spectrum (strong colors) --- */
+  --orange: #ff7a1f;
+  --pink: #ff2d78;
+  --purple: #9b2fe3;
+  --blue: #2f5bff;
+
+  /* --- Soft Spectrum Fields (flat) --- */
+  --orange-50: #fff1e6;
+  --pink-50: #ffe9f2;
+  --purple-50: #f3e9fd;
+  --blue-50: #e8eeff;
+
+  /* Compatibility aliases */
+  --spectrum-orange: var(--orange);
+  --spectrum-pink: var(--pink);
+  --spectrum-purple: var(--purple);
+  --spectrum-blue: var(--blue);
+
+  /* Allowed ONLY on logo, hero signature frame, featured plan border & final CTA frame */
+  --spectrum-gradient: linear-gradient(
+    135deg,
+    #ff7a1f 0%,
+    #ff2d78 36%,
+    #9b2fe3 68%,
+    #2f5bff 100%
+  );
+
+  /* --- Neutrals & UI --- */
+  --bg: #ffffff;
+  --tint: #f6f6fb;
+  --tint-2: #eeeff8;
+  --line: #e3e4f0;
+  --ink: #14163d;
+  --ink-2: #50546f;
+  --accent: #2f5bff;
+  --accent-hover: #2247d6;
+  --accent-soft: #e8eeff;
+  --on-accent: #ffffff;
+
+  /* --- Layered Neutral Navy Shadows (never colored glows) --- */
+  --shadow-device: 0 24px 60px rgba(20, 22, 61, 0.12),
+    0 4px 12px rgba(20, 22, 61, 0.06);
+  --shadow-card-hover: 0 18px 42px rgba(20, 22, 61, 0.09),
+    0 4px 12px rgba(20, 22, 61, 0.04);
+  --shadow-dropdown: 0 12px 32px -8px rgba(20, 22, 61, 0.1);
+
+  /* --- Typography --- */
+  --font-display-family: var(--font-outfit), system-ui, -apple-system, sans-serif;
+  --font-body-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --text-hero: clamp(2.85rem, 6.4vw, 6.25rem);
+  --text-h2: clamp(2.5rem, 4.8vw, 4.75rem);
+  --text-body: 1.0625rem; /* 17px */
+  --leading-body: 1.65;
+  --text-label: 0.75rem;
+  --tracking-label: 0.14em;
+
+  /* --- Spacing & Layout --- */
+  --container-max: 1320px;
+  --container-gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-y: clamp(4.5rem, 9vw, 9.5rem); /* 72px mobile -> 152px desktop */
+
+  /* --- Radii & Lines --- */
+  --radius-frame: 28px;
+  --radius-pane: 24px;
+  --radius-control: 12px;
+  --radius-pill: 9999px;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-tint: var(--tint);
+  --color-tint-2: var(--tint-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+
+  --color-orange: var(--orange);
+  --color-pink: var(--pink);
+  --color-purple: var(--purple);
+  --color-blue: var(--blue);
+  --color-orange-50: var(--orange-50);
+  --color-pink-50: var(--pink-50);
+  --color-purple-50: var(--purple-50);
+  --color-blue-50: var(--blue-50);
+
+  --color-spectrum-orange: var(--orange);
+  --color-spectrum-pink: var(--pink);
+  --color-spectrum-purple: var(--purple);
+  --color-spectrum-blue: var(--blue);
+
+  --font-display: var(--font-display-family);
+  --font-sans: var(--font-body-family);
+  --font-mono: var(--font-mono-family);
+
+  --radius-frame: var(--radius-frame);
+  --radius-pane: var(--radius-pane);
+  --radius-control: var(--radius-control);
+}

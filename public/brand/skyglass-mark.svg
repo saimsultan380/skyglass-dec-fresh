@@ -1,0 +1,40 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skyglass IPTV Mark">
+  <defs>
+    <linearGradient id="skyglass-mark-spectrum" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A1F" />
+      <stop offset="36%" stop-color="#FF2D78" />
+      <stop offset="68%" stop-color="#9B2FE3" />
+      <stop offset="100%" stop-color="#2F5BFF" />
+    </linearGradient>
+  </defs>
+  <rect
+    x="3"
+    y="3"
+    width="42"
+    height="42"
+    rx="12"
+    stroke="url(#skyglass-mark-spectrum)"
+    stroke-width="2"
+    fill="#FFFFFF"
+  />
+  <text
+    x="11"
+    y="31"
+    font-family="Outfit, system-ui, sans-serif"
+    font-size="20"
+    font-weight="300"
+    fill="#FF2D78"
+  >
+    S
+  </text>
+  <text
+    x="22"
+    y="31"
+    font-family="Outfit, system-ui, sans-serif"
+    font-size="20"
+    font-weight="800"
+    fill="#14163D"
+  >
+    G
+  </text>
+</svg>

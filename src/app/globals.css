@@ -1,26 +1,131 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@layer base {
+  html {
+    color-scheme: light;
+    background-color: var(--bg);
+    color: var(--ink);
+    scroll-behavior: auto;
+  }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body-family);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  ::selection {
+    background-color: var(--blue-50);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes skyglass-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes skyglass-progress {
+  0% {
+    transform: scaleX(0.18);
+  }
+  50% {
+    transform: scaleX(0.88);
+  }
+  100% {
+    transform: scaleX(0.18);
+  }
+}
+
+@keyframes skyglass-tile-drift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-18px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display-family);
+  }
+
+  .font-mono-label {
+    font-family: var(--font-mono-family);
+    font-size: var(--text-label);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+  }
+
+  .container-sky {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--container-gutter);
+  }
+
+  .shadow-device {
+    box-shadow: var(--shadow-device);
+  }
+
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .animate-marquee {
+    animation: skyglass-marquee 34s linear infinite;
+  }
+
+  .group:hover .animate-marquee,
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .animate-screen-progress {
+    transform-origin: left center;
+    animation: skyglass-progress 9s ease-in-out infinite;
+  }
+
+  .animate-tile-drift {
+    animation: skyglass-tile-drift 12s ease-in-out infinite;
+  }
+
+  .bg-logo-gradient {
+    background-image: var(--spectrum-gradient);
+  }
+
+  .text-logo-gradient {
+    background-image: var(--spectrum-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-screen-progress,
+  .animate-tile-drift {
+    animation: none;
+  }
 }
