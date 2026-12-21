@@ -1,0 +1,189 @@
+Amazon Firestick|IPTV Smarters, TiviMate, XCIPTV, OTT Navigator
+Amazon Firestick: How to Download Sky Glass IPTV
+#Sky Glass Downloader code for Firestick
+Install your Sky Glass IPTV application on Amazon Firestick using the Downloader app. Enter the Sky Glass Downloader code 9557305 to access the supplied installation file and follow these steps to complete your setup.
+- Install Downloader: Open the Amazon Appstore, search for Downloader by AFTVnews and install it.
+- Allow installation permissions: Open Firestick Settings and enable installation permissions for Downloader if required.
+- Enter the Downloader code: Launch Downloader and enter 9557305 in the URL or code field.
+- Download the application: Follow the on-screen instructions to access and download the supplied IPTV player.
+- Install and open: Complete the installation and launch the application on your Firestick.
+- Add your subscription: Select Add Playlist or the Xtream Codes API login option.
+- Enter your account details: Add the username, password and server URL or M3U playlist supplied by support.
+- Start streaming: Save your settings, allow the channels and categories to load, and test playback.
+Important: The Downloader code 9557305 is for accessing the application download. It is not your IPTV username, password or subscription activation code.
+Need a Sky Glass Downloader code? Contact support to obtain the correct download instructions for your subscription.
+
+Fire TV Cube|IPTV Smarters, TiviMate, XCIPTV
+Fire TV Cube: Install Your IPTV Player
+The Amazon Fire TV Cube supports compatible Fire TV applications, making installation similar to a Firestick.
+- Open the Amazon Appstore and search for your preferred IPTV player.
+- Install the application if it is available for your device.
+- If using Downloader, obtain the verified application link or code from support.
+- Open the installed player and select Add Playlist.
+- Enter your subscription credentials and save the configuration.
+- Allow the application to load its channels and test playback.
+You can use this method to configure your Sky Glass IPTV subscription on a compatible Fire TV Cube.
+
+Android TV|TiviMate, IPTV Smarters, OTT Navigator, XCIPTV
+Android TV: Sky Glass IPTV App Download and Setup
+Android TV users can install compatible IPTV applications directly through Google Play or another trusted distribution source.
+- Open Google Play Store on your Android TV.
+- Search for an IPTV player such as TiviMate, IPTV Smarters or XCIPTV.
+- Select a compatible application and install it.
+- Launch the player and choose the login method provided by your service.
+- Enter your username, password and server URL, or add your M3U playlist.
+- Save the details and wait for the channel list to load.
+If you cannot find the required application in Google Play, contact support for an alternative installation method.
+
+Google TV|TiviMate, IPTV Smarters, OTT Navigator
+Google TV: Set Up Sky Glass IPTV
+Google TV supports several IPTV applications through its app marketplace. You can configure your IPTV subscription without using a separate streaming device.
+- Open the Apps section on your Google TV.
+- Search for TiviMate, IPTV Smarters or another compatible IPTV player.
+- Download and install your preferred application.
+- Open the player and select Add User or Add Playlist.
+- Enter the subscription information supplied by support.
+- Refresh the playlist and check whether live channels and VOD categories appear.
+Use a compatible remote or connected keyboard to make entering longer account details easier.
+
+Samsung Smart TV|IBO Player, SmartOne IPTV, SET IPTV, Smart IPTV
+Samsung Smart TV: Download and Configure an IPTV Player
+To set up Sky Glass IPTV on a Samsung Smart TV, first check which IPTV applications are available in your television's Apps section.
+- Press the Home button on your Samsung TV remote.
+- Open Apps and use the search function to find a compatible player.
+- Consider applications such as IBO Player, SmartOne IPTV or SET IPTV where available.
+- Install and launch your selected player.
+- Note the device information or playlist setup details displayed by the application.
+- Follow the player's official playlist upload or account configuration instructions.
+- Add your subscription information and refresh the application.
+Samsung televisions use different operating systems and models, so not every IPTV player will be available on every TV.
+
+LG Smart TV|IBO Player, SmartOne IPTV, SET IPTV, SS IPTV
+LG Smart TV: Sky Glass IPTV Installation Guide
+LG Smart TVs running webOS can support compatible IPTV players through the LG Content Store, depending on the model and region.
+- Switch on your LG Smart TV and connect it to the internet.
+- Open the LG Content Store or Apps section.
+- Search for IBO Player, SmartOne IPTV, SET IPTV or another supported application.
+- Install an available player and open it.
+- Follow the application's instructions to obtain its device or playlist information.
+- Add your M3U playlist or supported account credentials through the approved configuration method.
+- Refresh the application and test a channel.
+If your preferred player does not appear in the LG app store, check its compatibility with your TV's webOS version before choosing an alternative.
+
+Sony Smart TV|IPTV Smarters, TiviMate, compatible Android TV players
+Sony Smart TV: Set Up IPTV on Your Television
+Many Sony Android TV and Google TV models support IPTV applications through Google Play.
+- Open the Google Play Store on your Sony television.
+- Search for IPTV Smarters, TiviMate or another compatible player.
+- Download and install the application.
+- Launch it and select the appropriate account or playlist option.
+- Enter the subscription details supplied by support.
+- Save your settings and allow the application to load its content.
+For older Sony Smart TVs that do not use Android TV or Google TV, check the available applications for your specific model.
+
+Hisense and TCL TV|Compatible players available through the TV's app store
+Hisense and TCL Smart TVs: IPTV Setup Instructions
+Hisense and TCL televisions use different operating systems, including Google TV, Android TV, VIDAA and Roku TV.
+- Open your television's application store.
+- Identify the operating system and search for compatible IPTV players.
+- Install an available player, such as a supported version of IPTV Smarters or another compatible application.
+- Open the application and choose its playlist configuration option.
+- Enter your supplied subscription details.
+- Save the playlist and refresh the channel list.
+If your television does not support your preferred player, you can consider using a compatible Firestick or Android TV device connected through HDMI.
+
+Android Phones and Tablets|IPTV Smarters, TiviMate, XCIPTV
+Android Phones and Tablets: Download Sky Glass IPTV
+Android smartphones and tablets offer several ways to access IPTV services through compatible applications.
+- Open Google Play Store on your Android device.
+- Search for IPTV Smarters, XCIPTV or another supported IPTV player.
+- Install your preferred application.
+- Open it and select the Xtream Codes API or M3U login option, depending on your subscription.
+- Enter the username, password and server details provided by support.
+- Save the account and wait for the playlist to load.
+You can then browse available channels, movies and series directly from your Android device.
+
+iPhone and iPad|Smarters Player Lite, IPTVX, UHF IPTV, IPlayTV
+iPhone and iPad: Install an IPTV Player on iOS
+For Apple mobile devices, you can download compatible IPTV players from the Apple App Store.
+- Open the App Store on your iPhone or iPad.
+- Search for Smarters Player Lite, IPTVX, UHF IPTV or IPlayTV.
+- Install an application compatible with your iOS version.
+- Launch the player and choose its playlist or account setup option.
+- Enter your supplied M3U URL or supported login information.
+- Save the configuration and refresh the playlist.
+The availability of individual players and their supported login methods may vary. Check the app's current requirements before installing.
+
+Apple TV|IPTVX, UHF IPTV, IPlayTV, compatible Smarters apps
+Apple TV: Configure Your IPTV Subscription
+Apple TV users can access compatible IPTV applications through the tvOS App Store.
+- Open the App Store on your Apple TV.
+- Search for IPTVX, UHF IPTV, IPlayTV or another supported player.
+- Download and open the application.
+- Select the option to add a playlist or account.
+- Enter your subscription information using the available setup method.
+- Save your settings and wait for the channel categories to appear.
+Some applications also support playlist configuration through a companion website. Follow the application's official instructions when using this method.
+
+Windows PC and Laptop|VLC Media Player, IPTV Smarters, Kodi, IPTVnator
+Windows PC and Laptop: Watch IPTV on Windows
+You can use a compatible IPTV player on a Windows 10 or Windows 11 computer.
+- Download VLC Media Player or another compatible IPTV application from its official website.
+- Install and launch the software.
+- For an M3U playlist, open the network stream option in VLC.
+- Paste your supplied M3U playlist URL.
+- Select Play and wait for the available stream to load.
+Alternatively, use a compatible IPTV application that supports Xtream Codes API login to access channel categories and VOD menus.
+
+Mac|VLC Media Player, Kodi, IPTV Smarters
+Mac: Set Up Sky Glass IPTV on macOS
+Mac users can access IPTV through compatible macOS applications.
+- Open the Mac App Store or the official website of your chosen IPTV player.
+- Download a compatible application, such as VLC Media Player or another supported player.
+- Install and launch the application.
+- Select the network stream or playlist option.
+- Enter the M3U URL supplied with your subscription.
+- Save the playlist and test playback.
+Check the application's macOS compatibility before downloading it.
+
+MAG Box|Built-in MAG portal
+MAG Box: Configure Your IPTV Portal
+MAG devices use a different setup method from Android and Fire TV applications. They commonly connect through a portal address.
+- Connect your MAG Box to your television and internet connection.
+- Open the device settings and navigate to System Settings.
+- Find the Servers or Portals section.
+- Enter the portal URL provided by your IPTV service provider.
+- Save the configuration and restart the device if required.
+- Allow the portal to connect and load its available channels.
+Your device may also require its MAC address to be registered with the provider. Contact support for the correct portal configuration.
+
+Enigma2 Receiver|Compatible IPTV plugins and media players
+Enigma2: Install and Configure an IPTV Playlist
+Enigma2 receivers support different IPTV installation methods depending on their firmware and installed plugins.
+- Connect your Enigma2 receiver to the internet.
+- Check which IPTV plugins or playlist tools your receiver supports.
+- Use a compatible installation method recommended for your receiver's firmware.
+- Add the M3U playlist or supported account information supplied by your provider.
+- Save the configuration and refresh the channel list.
+- Test playback through the receiver's media interface.
+Installation methods vary between Enigma2 models, so confirm the correct procedure before installing additional plugins.
+
+Formuler Box|MyTVOnline 2, MyTVOnline 3
+Formuler Box: Configure IPTV Using MyTVOnline
+Formuler devices offer dedicated MyTVOnline applications, with supported versions depending on the model.
+- Connect your Formuler Box to your television and internet.
+- Open MyTVOnline 2 or MyTVOnline 3, depending on your device.
+- Select the option to add a portal or playlist.
+- Enter the portal URL or account details provided by your service.
+- Save the configuration and allow the application to connect.
+- Browse the loaded channels and test a stream.
+Use the version supported by your particular Formuler model.
+
+Roku|Check the Roku Channel Store for available compatible applications
+Roku: Check IPTV Application Compatibility
+Roku has a more restricted application ecosystem than Fire TV and Android TV. Its supported IPTV options can also vary by region.
+- Open the Roku Channel Store.
+- Search for available IPTV-compatible applications.
+- Check the application's supported playlist formats and installation requirements.
+- Install a suitable application if one is available.
+- Follow its official instructions to add your playlist, where supported.

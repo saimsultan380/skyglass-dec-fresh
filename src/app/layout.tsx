@@ -1,53 +1,29 @@
-import type { Metadata } from "next";
-import localFont from "next/font/local";
-import { LenisProvider } from "@/components/LenisProvider";
-import { SEO_CONTENT } from "@/lib/content";
+import type { Metadata, Viewport } from "next";
 import { PLACEHOLDERS } from "@/lib/placeholders";
 import "./globals.css";
 
-const outfit = localFont({
-  src: "../fonts/outfit-variable.woff2",
-  variable: "--font-outfit",
-  weight: "100 900",
-  display: "swap",
-});
-
-const inter = localFont({
-  src: "../fonts/inter-variable.woff2",
-  variable: "--font-inter",
-  weight: "100 900",
-  display: "swap",
-});
-
-const jetbrainsMono = localFont({
-  src: "../fonts/jetbrains-mono-variable.woff2",
-  variable: "--font-jetbrains-mono",
-  weight: "100 800",
-  display: "swap",
-});
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#ffffff",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(PLACEHOLDERS.siteUrl),
-  title: SEO_CONTENT.title,
-  description: SEO_CONTENT.description,
+  title: "Sky Glass IPTV: #1 IPTV UK - Buy Sky Glass IPTV at 81% Off",
+  description:
+    "Get premium Sky Glass IPTV in the UK. We provide best IPTV UK plans. Enjoy a free trial & choose Sky Glass IPTV subscription. Become Skyglass IPTV Reseller",
   icons: {
-    icon: [
-      { url: "/skyglass-tv-favicon.ico", sizes: "any" },
-      { url: "/skyglass-tv-favicon.png", type: "image/png" },
-    ],
-    apple: "/skyglass-tv-favicon.png",
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
   openGraph: {
-    title: SEO_CONTENT.title,
-    description: SEO_CONTENT.description,
     type: "website",
     locale: "en_GB",
-    images: [
-      {
-        url: "/skyglass-logo-front-tv-iptv-matched.png",
-        alt: "Skyglass IPTV",
-      },
-    ],
+    title: "Sky Glass IPTV: #1 IPTV UK - Buy Sky Glass IPTV at 81% Off",
+    description:
+      "Get premium Sky Glass IPTV in the UK. We provide best IPTV UK plans. Enjoy a free trial & choose Sky Glass IPTV subscription. Become Skyglass IPTV Reseller",
+    images: ["/particles.webp"],
   },
 };
 
@@ -57,19 +33,25 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en-GB"
-      className={`${outfit.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-bg text-ink">
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-[10px] focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent"
-        >
-          Skip to content
-        </a>
-        <LenisProvider>{children}</LenisProvider>
-      </body>
+    <html lang="en-GB">
+      <head>
+        <link
+          rel="preload"
+          href="/DMSans_700Bold.ttf"
+          as="font"
+          type="font/ttf"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/DMSans_400Regular.ttf"
+          as="font"
+          type="font/ttf"
+          crossOrigin="anonymous"
+        />
+        <link rel="preload" href="/particles.webp" as="image" />
+      </head>
+      <body id="home">{children}</body>
     </html>
   );
 }

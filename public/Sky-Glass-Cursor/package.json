@@ -1,0 +1,13 @@
+{
+  "name": "sky-glass-particle-fade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sky Glass IPTV single-page website",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node serve.cjs",
+    "start": "node serve.cjs",
+    "build": "node build.cjs",
+    "verify": "node verify.cjs"
+  }
+}
