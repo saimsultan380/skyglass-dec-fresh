@@ -16,7 +16,7 @@ type ContactIntent = "order" | "trial" | "support" | "contact" | "reseller";
 type DeviceFamily = "all" | "tv" | "box" | "mobile" | "computer";
 
 // Enter the international number as digits, with no leading plus or spaces.
-const WHATSAPP_NUMBER = "447460676632";
+const WHATSAPP_NUMBER = "447782265496";
 
 const DIALOG_TITLES: Record<ContactIntent, string> = {
   order: "Buy Sky Glass IPTV",
@@ -1455,7 +1455,7 @@ export function SkyGlassPage() {
         className="whatsapp-float"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Sky Glass IPTV on WhatsApp (+44 7460 676632)"
+        aria-label="Chat with Sky Glass IPTV on WhatsApp (+44 7782 265496)"
       >
         <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
           <path

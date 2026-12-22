@@ -46,7 +46,7 @@ const jsonLd = {
       },
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+447460676632",
+        telephone: "+447782265496",
         contactType: "customer support",
         areaServed: "GB",
         availableLanguage: "English",
