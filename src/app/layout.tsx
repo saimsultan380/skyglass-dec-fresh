@@ -23,6 +23,9 @@ export const metadata: Metadata = {
   ...(isPreviewOrStaging
     ? { robots: { index: false, follow: false } }
     : { robots: { index: true, follow: true } }),
+  verification: {
+    google: "5hNZHrGlDmFTHCsLjDPepFZHiC0xvxXkULeX4eb8m0Y",
+  },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
